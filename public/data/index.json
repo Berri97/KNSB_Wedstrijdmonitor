@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "config": {
+      "id": "d2f0cb1f-0d07-487f-956a-818d12b092cb",
+      "name": "SYE 2 Clubwedstrijd",
+      "gender": "all",
+      "interval": 15,
+      "end": "2027-01-03",
+      "url": "https://inschrijven.schaatsen.nl/#/wedstrijd/d2f0cb1f-0d07-487f-956a-818d12b092cb/deelnemers"
+    },
+    "checkedAt": "2026-12-20T20:32:33.618Z",
+    "lastAttempt": "2026-12-20T20:32:33.618Z",
+    "baselineAt": "2026-12-20T20:32:33.618Z",
+    "health": "ok",
+    "counts": {
+      "confirmed": 73,
+      "pending": 0,
+      "withdrawn": 1
+    },
+    "changeCount": 0
+  }
+]

@@ -1,0 +1,776 @@
+{
+  "groups": [
+    {
+      "id": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "name": "300 - 500 m"
+    },
+    {
+      "id": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "name": "100 - 300 m"
+    },
+    {
+      "id": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "name": "100 - 100 m"
+    },
+    {
+      "id": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "name": "300 - 300 m"
+    }
+  ],
+  "participants": [
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "0d5ae59a-f824-421b-affc-3d1ce34f89a4",
+      "name": "Femm Kuiper",
+      "category": "DC1",
+      "number": 40,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "0dd455f5-6e19-49fa-9315-6bcf421f96d4",
+      "name": "Jasmijn Schepers",
+      "category": "DPA",
+      "number": 36,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "20088f9f-f963-422a-99b6-951469b81de7",
+      "name": "Emely Wagtenveld",
+      "category": "DPA",
+      "number": 13,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "2b5812d7-a68d-442f-9676-a3f32bdf9c16",
+      "name": "Silke Kamphuis",
+      "category": "DPA",
+      "number": 20,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "3ee57be0-7408-4fd4-bf8e-fd7ce397bab6",
+      "name": "Marith van Workum",
+      "category": "DPA",
+      "number": 35,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "544ba303-f694-4eaa-90d3-451aaad533c5",
+      "name": "Julia Kettelarij",
+      "category": "DC1",
+      "number": 11,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "59687e1b-1cbd-41f1-be16-5df995bfe58c",
+      "name": "Dirk Lok",
+      "category": "HPA",
+      "number": 54,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "59bd8191-9ad9-497a-8762-24c50ce27a7a",
+      "name": "Myrthe Tekelenburg",
+      "category": "DB1",
+      "number": 7,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "5b8922eb-c40e-44b7-9d73-8be1ae600430",
+      "name": "Wende Hendriks",
+      "category": "DC2",
+      "number": 47,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "78de1402-02c1-4626-a3e9-403fb649a705",
+      "name": "Maike van de Walle",
+      "category": "DPA",
+      "number": 19,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "a8a5b9e1-8ecd-419d-8ebd-3c6576020df8",
+      "name": "Jasper Drent",
+      "category": "HC1",
+      "number": 71,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "abfe16f9-0a85-473f-b13f-58c0ff56676a",
+      "name": "Mirthe Bos",
+      "category": "DC1",
+      "number": 67,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "c13359ec-0049-4a7d-a300-2e41269cc34f",
+      "name": "Tiemen Mink",
+      "category": "HC2",
+      "number": 38,
+      "club": "Centrale Schaatstraining Vriezenveen",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "cd32d83b-1891-41ef-ab7f-bbd89fc8856c",
+      "name": "Femke Floors",
+      "category": "DC1",
+      "number": 63,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "f01942c5-b553-414e-922d-ddf92d097b93",
+      "name": "Iris Tekelenburg",
+      "category": "DPA",
+      "number": 8,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "4e6e1847-3bbb-4698-9d78-95e418327b85",
+      "id": "fe6cd2a6-52ee-4234-a527-8558d151d2a2",
+      "name": "Eline Bosma",
+      "category": "DPA",
+      "number": 12,
+      "club": "Wierdense IJsClub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "081ea756-c817-4464-860e-acd2fc88e281",
+      "name": "Luna Kuiper",
+      "category": "DPD",
+      "number": 55,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "0ebb1dbf-6c57-458c-ad71-563e462cf6d7",
+      "name": "Izzy Meenks",
+      "category": "DPC",
+      "number": 3,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "179b1937-ab98-402c-8e82-92f54adb9296",
+      "name": "Isabel Alkoutobi",
+      "category": "DPD",
+      "number": 70,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "1a2a0c85-f1d8-4ee8-acb7-7f4cf0529250",
+      "name": "Yfke Veltman",
+      "category": "DPD",
+      "number": 9,
+      "club": "IJs- en Skeelerclub Haaksbergen IJSCH",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "1b7bae18-afa7-40cf-8e88-1d7f6a9c661c",
+      "name": "Lucas Schepers",
+      "category": "HPC",
+      "number": 37,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "2e5cdca3-4c10-454b-8303-acfec7f4343a",
+      "name": "Jasmijn ter Brugge",
+      "category": "DPC",
+      "number": 44,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "3622ab4e-00ad-4de2-a5cc-16a5a013d121",
+      "name": "Aureja Shah",
+      "category": "DPC",
+      "number": 23,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "393bb1a0-f638-4a36-a573-2cf4ec8c1e43",
+      "name": "Walt Korenromp",
+      "category": "HPC",
+      "number": 52,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "40693770-1bc2-4f53-9daf-25864a8a77ad",
+      "name": "Ilse Hobrink",
+      "category": "DPD",
+      "number": 74,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "47f1ee31-37cd-4b75-aba8-ef0859bf6dd5",
+      "name": "Mees van de Velden",
+      "category": "HPC",
+      "number": 64,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "57ed5e23-e079-49d2-9e69-2b3351db9771",
+      "name": "Tijn Smit",
+      "category": "HPD",
+      "number": 49,
+      "club": "IJsclub Lonneker",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "6643f968-3671-4ac3-bd71-615d1a853dcd",
+      "name": "Ties de Jonge",
+      "category": "HPC",
+      "number": 41,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "77d7efcf-018c-4e4f-bd3f-a5e5ff399a16",
+      "name": "Chloë-Sophie Dijkstra",
+      "category": "DPC",
+      "number": 17,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "7e805f6d-d388-464c-909f-0d462ea84317",
+      "name": "Mart Hop",
+      "category": "HPD",
+      "number": 32,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "7ee85118-bf3b-40f6-ab58-9bff5c8b5cb8",
+      "name": "Aurius Shah",
+      "category": "HPC",
+      "number": 24,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "83629c44-6add-4208-a8c7-7dd5cbf87b9d",
+      "name": "Elin Käveker",
+      "category": "DPC",
+      "number": 10,
+      "club": "IJs- en Skeelerclub Haaksbergen IJSCH",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "9a6814fd-5e99-4057-8474-dcb60397f160",
+      "name": "Tess Bresser",
+      "category": "DPD",
+      "number": 48,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "9f0e1db8-296d-42fe-9c22-ecafd09216c8",
+      "name": "Lunde Pots",
+      "category": "DPC",
+      "number": 15,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "a0e2fc07-aa93-4745-b5bf-0d6e81d9e22c",
+      "name": "Loïs Uitslag",
+      "category": "DPC",
+      "number": 25,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "a1639680-94a0-4ba7-81c6-95505e631253",
+      "name": "Olivia Demirdag",
+      "category": "DPC",
+      "number": 51,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "a5fb7d98-10e5-42ad-a5c4-7cbcf0d9f9e6",
+      "name": "Rens van der Velden",
+      "category": "HPD",
+      "number": 59,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "b7e9f088-dfec-4eee-9116-f884f28d367e",
+      "name": "Femm Koekkoek",
+      "category": "DPD",
+      "number": 29,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "bf44725e-101b-4f65-8a3a-e33cb78e5d35",
+      "name": "Lisa ter Brugge",
+      "category": "DPD",
+      "number": 43,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "cd23ca3e-fbee-4122-81cf-4f67466855eb",
+      "name": "Olivier Beuvink",
+      "category": "HPD",
+      "number": 53,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "d375f88f-9d8a-4d1f-8c63-8beed5f40bcd",
+      "name": "Tess Koel",
+      "category": "DPD",
+      "number": 1,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "d414c98f-acb0-4238-9b89-dfa93101e048",
+      "name": "Boukje Schepers",
+      "category": "DPC",
+      "number": 14,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "e8d2666e-87db-4eea-a494-4889fd57321b",
+      "name": "Vajèn Hemersma",
+      "category": "DPC",
+      "number": 34,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "withdrawn",
+      "reserve": null
+    },
+    {
+      "groupId": "7977402e-2b66-44ea-b157-eaa8793fdd02",
+      "id": "eb9bfeb4-235f-4786-a969-13db0fecdc1e",
+      "name": "Sanne van de Walle",
+      "category": "DPC",
+      "number": 18,
+      "club": "Schaatsvereniging De IJsvogels Denekamp",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "050fdb19-19aa-4347-b424-a1d0c6a1386c",
+      "name": "Noël Uitslag",
+      "category": "DPE",
+      "number": 26,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "32a607e5-38b9-475f-a762-f43ae8ed3b94",
+      "name": "Benthe Pots",
+      "category": "DPE",
+      "number": 16,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "341729d3-2c4d-4ca9-ba2e-ecc397622d5d",
+      "name": "Jonas Wessels",
+      "category": "HPF",
+      "number": 31,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "3e159f8c-dcca-4352-b3e6-8218b954b614",
+      "name": "Esmee de Wit",
+      "category": "DPF",
+      "number": 6,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "51a07f90-4934-4507-8de3-a08981c6a4d0",
+      "name": "Marie Peters",
+      "category": "DPE",
+      "number": 33,
+      "club": "IJsclub Lonneker",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "59142af0-3533-466e-9c5b-ac9d4e9b9ec0",
+      "name": "Niels Horstink",
+      "category": "HPF",
+      "number": 22,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "96aba27c-1150-4466-a520-482678e3f5af",
+      "name": "Iris Arends",
+      "category": "DPF",
+      "number": 68,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "9881ec9f-41e6-4312-9986-0717a340faf8",
+      "name": "Jip Oldenhof",
+      "category": "HPF",
+      "number": 4,
+      "club": "IJs- en Skeelerclub Haaksbergen IJSCH",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "9f2ce52e-9e43-4bd1-b93b-1c9ee1573725",
+      "name": "Tibo ten Dam",
+      "category": "HPE",
+      "number": 66,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "bb59fe1e-3715-44ee-b059-75884789e7c0",
+      "name": "Loïs de Jonge",
+      "category": "DPF",
+      "number": 42,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "bc694c45-61ad-4932-bec7-4f426804652c",
+      "name": "Jelte van der Velden",
+      "category": "HPF",
+      "number": 58,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "c0dbe77e-9956-48a7-b947-192c1dcf9be1",
+      "name": "Noël de Wit",
+      "category": "DPF",
+      "number": 5,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "cf8bc868-983d-4fe5-ba05-a425881bf719",
+      "name": "Mia Jazz Baltus",
+      "category": "DPE",
+      "number": 45,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "d2d4d3c0-c7df-4a0e-9c3d-6d1bf957d478",
+      "name": "Kasper Wessels",
+      "category": "HPF",
+      "number": 30,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "e4b64b3c-2fca-4312-bd46-06658f3ced0a",
+      "name": "Sophie Haandrikman",
+      "category": "DPF",
+      "number": 62,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "e8aef642-fd52-45b5-b02a-ba290eb37b76",
+      "name": "Fien Hegeman",
+      "category": "DPE",
+      "number": 27,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "f2217ca3-1fca-42a1-96ef-e93c3a50bb7a",
+      "name": "Rico Verhage",
+      "category": "HPF",
+      "number": 28,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "84e6f3c5-fdee-4946-890f-9a388e573636",
+      "id": "f8914074-f92f-4cdf-989f-4cf784bfa977",
+      "name": "Tess Kormelink",
+      "category": "DPF",
+      "number": 61,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "000ed9fc-99bc-4cad-8ba9-9ae6fde36faa",
+      "name": "Liam ter Boo",
+      "category": "HPB",
+      "number": 46,
+      "club": "Sport en IJsvereniging Enschede",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "1219f79b-ab05-4d25-9869-e8648f7933f7",
+      "name": "Sanne Hobrink",
+      "category": "DPB",
+      "number": 73,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "19dc9d8d-0e10-4833-87b0-e8ad0e65a8a0",
+      "name": "Mila Koel",
+      "category": "DPB",
+      "number": 2,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "1fa1f596-7348-41e1-ac8c-1b84aa42649b",
+      "name": "Liz Hegeman",
+      "category": "DPB",
+      "number": 65,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "2bef50a8-4077-468f-b14d-800a27f388f1",
+      "name": "Mats Teders",
+      "category": "HPB",
+      "number": 60,
+      "club": "Oldenzaalse IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "5f60b60c-65ff-422f-82b2-56170480897b",
+      "name": "Myrthe Grobbink",
+      "category": "DPB",
+      "number": 21,
+      "club": "IJs- en Skeelerclub Haaksbergen IJSCH",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "5fdf5192-ddf6-4b4b-a243-92d713d6a3c6",
+      "name": "Pieter van het Bolscher",
+      "category": "HPB",
+      "number": 69,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "61fbaa9d-2145-4961-a0b2-58e3a9c736bd",
+      "name": "Tobias van der Velden",
+      "category": "HPB",
+      "number": 57,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "65dcb7c0-2ec8-4a15-a681-506efe2b76f8",
+      "name": "Lenn Raijmakers",
+      "category": "HPB",
+      "number": 56,
+      "club": "Bornse Schaats-en Skeelervereniging",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "b25d1a89-1c83-4544-b75f-6cd9292613ad",
+      "name": "Kick Smit",
+      "category": "HPB",
+      "number": 50,
+      "club": "IJsclub Lonneker",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "f2dff28e-e671-4bcd-9b1f-9c2bebd07d7a",
+      "name": "Renske Drent",
+      "category": "DPB",
+      "number": 72,
+      "club": "IJsclub Losser",
+      "status": "confirmed",
+      "reserve": null
+    },
+    {
+      "groupId": "d3e49904-08d6-4cd6-8836-74318c32a220",
+      "id": "fd4bcf6a-1d93-461f-88b3-d76bb6d59238",
+      "name": "Yinthe Pieper",
+      "category": "DPB",
+      "number": 39,
+      "club": "Hengelose IJsclub",
+      "status": "confirmed",
+      "reserve": null
+    }
+  ],
+  "config": {
+    "id": "d2f0cb1f-0d07-487f-956a-818d12b092cb",
+    "name": "SYE 2 Clubwedstrijd",
+    "gender": "all",
+    "interval": 15,
+    "end": "2027-01-03",
+    "url": "https://inschrijven.schaatsen.nl/#/wedstrijd/d2f0cb1f-0d07-487f-956a-818d12b092cb/deelnemers"
+  },
+  "baselineAt": "2026-12-20T20:32:33.618Z",
+  "checkedAt": "2026-12-20T20:32:33.618Z",
+  "lastAttempt": "2026-12-20T20:32:33.618Z",
+  "health": "ok",
+  "error": null,
+  "changes": []
+}
