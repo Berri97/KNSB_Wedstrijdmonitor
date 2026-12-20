@@ -1,0 +1,114 @@
+name: KNSB Wedstrijdmonitor
+on:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'add = nieuwe wedstrijd; update = bestaande wedstrijden controleren'
+        type: choice
+        options: [add, update]
+        default: add
+      wedstrijd_url:
+        description: 'KNSB-link (alleen bij add)'
+        type: string
+        required: false
+      wedstrijd_naam:
+        description: 'Weergavenaam (alleen bij add)'
+        type: string
+        required: false
+      gender:
+        description: 'Deelnemers (alleen bij add)'
+        type: choice
+        options: [all, men, women]
+        default: all
+      interval:
+        description: 'Controlefrequentie in minuten (alleen bij add)'
+        type: choice
+        options: ['5', '15', '30', '60']
+        default: '15'
+      end_date:
+        description: 'Laatste monitordag NL, JJJJ-MM-DD (alleen bij add)'
+        type: string
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: knsb-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || vars.KNSB_MONITOR_ENABLED == 'true')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      publish: ${{ steps.commit.outputs.publish }}
+      source_errors: ${{ steps.read.outputs.source_errors }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test vergelijkingslogica
+        run: npm test
+      - name: Wedstrijd toevoegen of bronnen controleren
+        id: read
+        env:
+          MODE: ${{ inputs.mode || 'update' }}
+          WEDSTRIJD_URL: ${{ inputs.wedstrijd_url }}
+          WEDSTRIJD_NAAM: ${{ inputs.wedstrijd_naam }}
+          GENDER: ${{ inputs.gender }}
+          INTERVAL: ${{ inputs.interval }}
+          END_DATE: ${{ inputs.end_date }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' }}
+        run: npm run monitor
+      - name: Bewaar metingen in Git
+        id: commit
+        env:
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data snapshots
+          if ! git diff --cached --quiet; then
+            git commit -m "KNSB monitor $(date -u +%FT%TZ)"
+            git push origin HEAD:main
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          elif [[ "$MANUAL" == true ]]; then
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/configure-pages@v5
+        if: steps.commit.outputs.publish == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.commit.outputs.publish == 'true'
+        with:
+          path: public
+  deploy:
+    needs: monitor
+    if: needs.monitor.outputs.publish == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publiceer dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
+  report:
+    needs: [monitor, deploy]
+    if: always() && needs.monitor.outputs.source_errors != '' && needs.monitor.outputs.source_errors != '0'
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          echo '::error::Een of meer bronnen mislukt. Vorige gegevens behouden; zie monitorlog.'
+          exit 1
